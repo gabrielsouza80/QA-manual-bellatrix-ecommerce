@@ -35,10 +35,8 @@ Demonstrar a capacidade de planejar, organizar e executar testes manuais em um a
 - Prints para evidências
 - Word para criação da documentação (testplan and final report)
 
-## 📂 Estrutura do repositório
-🔗 https://github.com/Gabriel-Dias80/qa-manual-bellatrix-ecommerce/tree/main/docs
-```bash
-📁 /docs
-├── 1. plano-de-teste.pdf
-├── 2. casos-de-teste.pdf
-├── 3. relatorio-final.pdf
+## 📂 Documentos
+
+- [Plano de testes](docs/1.%20testplan.pdf)
+- [Casos de teste](docs/2.%20Casos_de_Teste_Bellatrix.pdf)
+- [Relatório final](docs/3.%20Relatorio_Final_Testes_Bellatrix.pdf): 20 executados, 18 aprovados, 2 reprovados

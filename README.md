@@ -49,12 +49,8 @@ Demonstrate the ability to plan, organize, and execute manual tests in a simulat
 
 ---
 
-## 📁 Repository Structure
+## 📁 Documents (in Portuguese)
 
-🔗 [Access `/docs` folder](https://github.com/Gabriel-Dias80/qa-manual-bellatrix-ecommerce/tree/main/docs)
-
-```bash
-📁 /docs
-├── 1. test-plan.pdf
-├── 2. test-cases.pdf
-├── 3. final-report.pdf
+- [Test plan](docs/1.%20testplan.pdf)
+- [Test cases](docs/2.%20Casos_de_Teste_Bellatrix.pdf)
+- [Final report](docs/3.%20Relatorio_Final_Testes_Bellatrix.pdf): 20 executed, 18 passed, 2 failed
